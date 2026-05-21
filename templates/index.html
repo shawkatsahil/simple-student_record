@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}
+Home PAGe
+{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+
+<div class="text-center mb-4">
+    <h1 class="fw-bold">Welcome to FlaskStore</h1>
+     <p class="text-muted">We are building an E-commerce website step by step.</p>
+   </div>
+
+   <div class="row">
+       {% for product in products %}
+     <div class="col-md-4 mb-4">
+     <div class="card shadow">
+     <div class="card-body text-center">
+        <h5 class="card-title">{{ product }}</h5>
+        <p class="card-text">Amazing product .</p>
+            <button type="button" class="btn btn-primary btn-lg"> Add cart</button>
+            </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+
+{% endblock %}
+
+
+
+
+
+
+
